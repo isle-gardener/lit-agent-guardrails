@@ -13,6 +13,12 @@
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18019/badge)](https://www.bestpractices.dev/en/projects/18019/passing)
 [![OpenSSF Baseline](https://www.bestpractices.dev/projects/18019/baseline)](https://www.bestpractices.dev/en/projects/18019/baseline-2)
 
+![Node.js](https://img.shields.io/badge/Node.js-22.18%2B%20%7C%7C%2024%2B-5FA04E?logo=nodedotjs&logoColor=white)
+![Lit](https://img.shields.io/github/package-json/dependency-version/isle-gardener/lit-agent-guardrails/lit?label=Lit&color=324FFF&logo=lit&logoColor=white)
+![TypeScript](https://img.shields.io/github/package-json/dependency-version/isle-gardener/lit-agent-guardrails/dev/typescript?label=TypeScript&color=3178C6&logo=typescript&logoColor=white)
+
+> 系統最低需求：Node.js 22.18+ 或 24+（不支援 23）。使用開發容器時，本機不需安裝。詳見 [ADR 0001](adr/0001-node-minimum-version.zh-TW.md)。
+
 ## 為什麼需要它
 
 AI Agent 幾秒就能裝好一個套件、改好一段程式。問題是，你每一次都有看清楚嗎？
