@@ -13,6 +13,12 @@ A front-end template built with [Lit](https://lit.dev/) and TypeScript, with con
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18019/badge)](https://www.bestpractices.dev/en/projects/18019/passing)
 [![OpenSSF Baseline](https://www.bestpractices.dev/projects/18019/baseline)](https://www.bestpractices.dev/en/projects/18019/baseline-2)
 
+![Node.js](https://img.shields.io/badge/Node.js-22.18%2B%20%7C%7C%2024%2B-5FA04E?logo=nodedotjs&logoColor=white)
+![Lit](https://img.shields.io/github/package-json/dependency-version/isle-gardener/lit-agent-guardrails/lit?label=Lit&color=324FFF&logo=lit&logoColor=white)
+![TypeScript](https://img.shields.io/github/package-json/dependency-version/isle-gardener/lit-agent-guardrails/dev/typescript?label=TypeScript&color=3178C6&logo=typescript&logoColor=white)
+
+> Minimum requirement: Node.js 22.18+ or 24+ (23 is not supported). Not needed on your machine if you use the Dev Container. See [ADR 0001](docs/adr/0001-node-minimum-version.md).
+
 ## Why Use It
 
 An AI agent can install a package and change your code in seconds. Do you check every step?
