@@ -96,8 +96,8 @@ void describe('Given a page in a nested folder', () => {
   const nested = {
     name: 'intro',
     path: 'docs/intro/',
-    titleKey: SYS_KEYS.HOME.TITLE,
-    descriptionKey: SYS_KEYS.HOME.TAGLINE,
+    titleKey: SYS_KEYS.META.TITLE,
+    descriptionKey: SYS_KEYS.META.DESCRIPTION,
   };
   const [page] = renderLocalePages({ template, siteUrl, outDir: prod.outDir, pageList: [nested] });
 
@@ -106,7 +106,7 @@ void describe('Given a page in a nested folder', () => {
     assert.equal(page.file, `${prod.outDir}/en/docs/intro/index.html`);
     assert.ok(page.html.includes('src="../../../bundle.js"'));
     assert.ok(page.html.includes(`<link rel="canonical" href="${siteUrl}/en/docs/intro/">`));
-    assert.ok(page.html.includes(`<title>${en[SYS_KEYS.HOME.TITLE]}</title>`));
+    assert.ok(page.html.includes(`<title>${en[SYS_KEYS.META.TITLE]}</title>`));
     assert.ok(page.html.includes('data-page="intro"'));
   });
 
